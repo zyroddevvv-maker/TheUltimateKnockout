@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TheUltimateKnockout</title>
+
+<style>
+body {
+  margin:0;
+  font-family: 'Segoe UI', sans-serif;
+  background:#020617;
+  color:white;
+}
+
+/* NAVBAR */
+nav {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+  background:rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+}
+
+nav h2 {
+  color:#22c55e;
+}
+
+nav a {
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  transition:0.3s;
+}
+
+nav a:hover {
+  color:#22c55e;
+}
+
+/* HERO */
+.hero {
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+  url("https://images.unsplash.com/photo-1508098682722-e99c643e7f0b");
+
+  background-size:cover;
+  background-position:center;
+}
+
+.hero h1 {
+  font-size:50px;
+}
+
+.hero p {
+  color:#cbd5f5;
+}
+
+.btn {
+  margin-top:20px;
+  padding:12px 25px;
+  background:#22c55e;
+  border:none;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+.btn:hover {
+  background:#16a34a;
+}
+
+/* FEATURES */
+.features {
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:50px 20px;
+  flex-wrap:wrap;
+}
+
+.card {
+  background:#1e293b;
+  padding:20px;
+  border-radius:15px;
+  width:250px;
+  text-align:center;
+  transition:0.3s;
+}
+
+.card:hover {
+  transform:translateY(-10px);
+  background:#334155;
+}
+
+/* TOURNAMENTS */
+.tournaments {
+  padding:50px 20px;
+  text-align:center;
+}
+
+.tournament-card {
+  display:inline-block;
+  background:#1e293b;
+  border-radius:15px;
+  width:300px;
+  overflow:hidden;
+  margin:20px;
+  transition:0.3s;
+}
+
+.tournament-card:hover {
+  transform:scale(1.05);
+}
+
+.tournament-card img {
+  width:100%;
+  height:180px;
+  object-fit:cover;
+}
+
+.tournament-card button {
+  margin-top:10px;
+  padding:10px 20px;
+  background:#22c55e;
+  border:none;
+  color:white;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* FOOTER */
+footer {
+  text-align:center;
+  padding:20px;
+  color:#888;
+  border-top:1px solid #222;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h2>TheUltimateKnockout</h2>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="fixtures.html">Fixtures</a>
+    <a href="register.html">Register</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Unleash The Champion Within</h1>
+  <p>Join the most competitive football tournaments</p>
+  <a href="register.html"><button class="btn">Register Now</button></a>
+</div>
+
+<!-- FEATURES -->
+<div class="features">
+  <div class="card">
+    <h3>⚽ Pro Matches</h3>
+    <p>High intensity knockout tournaments</p>
+  </div>
+
+  <div class="card">
+    <h3>🏆 Big Rewards</h3>
+    <p>Win trophies & prize money</p>
+  </div>
+
+  <div class="card">
+    <h3>🔥 Fast Entry</h3>
+    <p>Quick and easy registration</p>
+  </div>
+</div>
+
+<!-- TOURNAMENTS -->
+<div class="tournaments">
+  <h2>🏆 Our Tournaments</h2>
+
+  <div class="tournament-card">
+    <img src="https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a">
+    <h3>Ultimate Knockout Cup 2026</h3>
+    <p>Season 1 • Live Now</p>
+    <a href="tournament1.html">
+      <button>View Fixtures</button>
+    </a>
+  </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 TheUltimateKnockout
+</footer>
+
+</body>
+</html>
